@@ -1,0 +1,59 @@
+body {
+  background: #383040;
+  background-image: radial-gradient(#4D4255 1px, transparent 0);
+  background-size: 40px 40px;
+  background-position: -19px -19px;
+}
+@font-face {
+	font-family: "Kei"; 
+	src: url("/fonts/keifont.ttf") format("truetype");
+}
+
+h1,h2 { 
+    font-family: 'Kei', sans-serif;
+    text-align: center;
+    font-weight: normal;
+    color: #F3D8FF;
+}
+
+
+.img {
+    border-width: 5px;
+    border-color: #F3D8FF;
+}
+
+
+.row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0 4px;
+}
+
+.column {
+    
+  flex: 25%;
+  max-width: 25%;
+  padding: 0 4px;
+}
+
+.column img {
+  margin-top: 8px;
+  vertical-align: middle;
+  width: 100%;
+}
+
+@media screen and (max-width: 800px) {
+  .column {
+    flex: 50%;
+    max-width: 50%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .column {
+    flex: 100%;
+    max-width: 100%;
+  }
+}
